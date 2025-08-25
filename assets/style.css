@@ -1,0 +1,171 @@
+/* Base styles for the webpage */
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ text-decoration: none;
+ list-style: none;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+  position: relative;
+  background-image: url("https://picsum.photos/1920/1080?random=1");
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+}
+
+p {
+ 
+}
+
+a {
+ 
+}
+
+a:hover {
+
+}
+
+ul {
+ 
+}
+
+li {
+
+} */
+
+nav {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding: 1rem;
+    position: fixed;
+    top: 0;
+    min-width: 100%;
+    /* height: 10rem; */
+    background-color: rgb(81, 161, 134);
+    opacity: 0.8;
+    z-index: 1;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-right: auto;
+    width: 100%;
+}
+
+nav ul li {
+    margin-right: 3rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: blue;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-direction: column;
+    margin: 4rem;
+    padding: 2rem;
+    height: auto;
+    background-color: #96bd77;
+    border-radius: 15px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10rem;
+    margin-top: 6.5rem;
+    background-color: aquamarine;
+    opacity: 0.8;
+    z-index: 0;
+}
+
+footer {
+    background-color: rgb(81, 161, 134);
+}
+
+.disturb {
+    background-color: bisque;
+    min-width: 20%;
+    min-height: 30rem;
+    position: fixed;
+    top: 10rem;
+    right: 10rem;
+    transition: 0.2s ease-in-out;
+}
+
+header h1,
+footer p {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card > .container-img {
+    display: flex;
+    height: auto;
+    width: 100%;
+}
+
+.card > .container-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    text-align: left;
+    width: 25vw;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.cookies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 100%;
+}
+
+#Bcook {
+    min-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 3rem;
+}
